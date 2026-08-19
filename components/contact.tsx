@@ -1,5 +1,6 @@
 import Link from "next/link";
-import Footer from "@/components/footer"
+import Footer from "@/components/footer";
+//import DefaultHome from '@/components/defaultHome';
 export default function Contact() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -8,12 +9,13 @@ export default function Contact() {
 
   return (
     <div>
+      
         <section className="relative w-full h-[300px] md:h-[350px] flex items-center justify-center overflow-hidden font-sans">
   
   {/* 1. Background Image Window */}
   {/* Replace '/path-to-court-scales.jpg' with your actual image route */}
   <img 
-    src="/path-to-court-scales.jpg" 
+    src="/contact.jpg" 
     alt="Contact Us Banner Background" 
     className="absolute inset-0 w-full h-full object-cover object-center"
   />
@@ -219,9 +221,9 @@ export default function Contact() {
         Absolute pinpoint markers can be laid over dynamically if using relative coordinates.
       */}
       <img 
-        src="/path-to-india-locations-map.png" 
+        src="/map.jpg" 
         alt="Regional Law Office Network Locations Map" 
-        className="w-full h-auto max-h-[460px] object-contain drop-shadow-md"
+        className="w-full h-auto max-h-[4600px] object-contain drop-shadow-md"
       />
     </div>
 

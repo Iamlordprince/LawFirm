@@ -1,34 +1,37 @@
 import { Scale } from 'lucide-react';
 import CommonAbout from '@/components/commonAbout';
-import Navbar from '@/components/navBar/navBar';
 
 export default function HomePage() {
   return (
     <div className="bg-gray-50 min-h-screen">
       {/* Hero Section */}
-      <section className="relative bg-slate-900 text-white py-24 md:py-32">
-        <div className="absolute inset-0 bg-black opacity-40"></div>
-        <div className="relative max-w-7xl mx-auto px-6 text-center md:text-left">
-          <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">
-            Transforming Equity <br />
-            With Precision And <br/>
-            <span className="text-amber-400">Gentle Advocacy</span>
-          </h1>
-          <p className="text-lg md:text-xl text-slate-300 mb-8 max-w-2xl">
-            We provide trusted legal representation with a strategic approach, delivering clear guidance, strong advocacy, and reliable solutions 
-            for individuals and businesses seeking justice, protection, and long-term legal confidence.
-          </p>
-          <div className="flex flex-col sm:flex-row justify-center md:justify-start gap-4">
-            <a 
-              href="#contact" 
-              className="bg-amber-500 hover:bg-amber-600 text-slate-950 font-semibold px-8 py-3 rounded shadow transition text-center"
-            >
-              Book Appointment
-            </a>
-            
-          </div>
-        </div>
-      </section>
+      <section 
+  className="relative bg-cover bg-center bg-no-repeat text-white py-20 md:py-30"
+  style={{ backgroundImage: `url('/law-desk-firm.jpg')` }}
+>
+  {/* Dark overlay to make the white text stand out against the background image */}
+  <div className="absolute inset-0 bg-black opacity-60"></div>
+
+  <div className="relative max-w-7xl mx-auto px-6 text-center md:text-left">
+    <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+      Transforming Equity <br />
+      With Precision And <br/>
+      <span className="text-amber-400">Gentle Advocacy</span>
+    </h1>
+    <p className="text-lg md:text-xl text-slate-300 mb-8 max-w-2xl">
+      We provide trusted legal representation with a strategic approach, delivering clear guidance, strong advocacy, and reliable solutions 
+      for individuals and businesses seeking justice, protection, and long-term legal confidence.
+    </p>
+    <div className="flex flex-col sm:flex-row justify-center md:justify-start gap-4">
+      <a 
+        href="#contact" 
+        className="bg-amber-500 hover:bg-amber-600 text-slate-950 font-semibold px-8 py-3 rounded shadow transition text-center"
+      >
+        Book Appointment
+      </a>
+    </div>
+  </div>
+</section>
       <section className="bg-white py-16 px-4 max-w-7xl mx-auto">
   <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
     
@@ -142,7 +145,7 @@ export default function HomePage() {
       <div>
         {/* Top Image Window */}
         <div className="h-44 w-full relative bg-slate-900">
-          <img src="/path-to-civil.jpg" alt="Civil Litigation" className="w-full h-full object-cover opacity-80" />
+          <img src="/four2.jpg" alt="Civil Litigation" className="w-full h-full object-cover opacity-80" />
           {/* Overlapping Absolute Icon Badge */}
           <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 translate-y-1/2 w-14 h-14 bg-[#0E2238] rounded-full border border-[#EAA33F] flex items-center justify-center text-[#EAA33F] z-10">
             <svg xmlns="http://w3.org" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" className="w-6 h-6">
@@ -172,7 +175,7 @@ export default function HomePage() {
     <div className="bg-[#0E2238] rounded-xl overflow-hidden shadow-lg border border-slate-800 flex flex-col justify-between group min-h-[460px]">
       <div>
         <div className="h-44 w-full relative bg-slate-900">
-          <img src="/path-to-contract.jpg" alt="Contract Drafting" className="w-full h-full object-cover opacity-80" />
+          <img src="/four1.jpg" alt="Contract Drafting" className="w-full h-full object-cover opacity-80" />
           <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 translate-y-1/2 w-14 h-14 bg-[#0E2238] rounded-full border border-[#EAA33F] flex items-center justify-center text-[#EAA33F] z-10">
             <svg xmlns="http://w3.org" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" className="w-6 h-6">
               <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/>
@@ -199,7 +202,7 @@ export default function HomePage() {
     <div className="bg-[#0E2238] rounded-xl overflow-hidden shadow-lg border border-slate-800 flex flex-col justify-between group min-h-[460px]">
       <div>
         <div className="h-44 w-full relative bg-slate-900">
-          <img src="/path-to-defense.jpg" alt="Criminal Defense" className="w-full h-full object-cover opacity-80" />
+          <img src="/four3.jpg" alt="Criminal Defense" className="w-full h-full object-cover opacity-80" />
           <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 translate-y-1/2 w-14 h-14 bg-[#0E2238] rounded-full border border-[#EAA33F] flex items-center justify-center text-[#EAA33F] z-10">
             <svg xmlns="http://w3.org" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" className="w-6 h-6">
               <path d="m14 13-5 5 2 2 5-5-2-2z"/><path d="m10 9-5 5 2 2 5-5-2-2z"/><path d="m17 2-3 3 5 5 3-3-5-5z"/><path d="M2 22h8"/>
@@ -226,7 +229,7 @@ export default function HomePage() {
     <div className="bg-[#0E2238] rounded-xl overflow-hidden shadow-lg border border-slate-800 flex flex-col justify-between group min-h-[460px]">
       <div>
         <div className="h-44 w-full relative bg-slate-900">
-          <img src="/path-to-family.jpg" alt="Family Law" className="w-full h-full object-cover opacity-80" />
+          <img src="/four4.jpg" alt="Family Law" className="w-full h-full object-cover opacity-80" />
           <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 translate-y-1/2 w-14 h-14 bg-[#0E2238] rounded-full border border-[#EAA33F] flex items-center justify-center text-[#EAA33F] z-10">
             <svg xmlns="http://w3.org" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" className="w-6 h-6">
               <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
@@ -298,7 +301,7 @@ export default function HomePage() {
         </div>
         {/* Step Image */}
         <div className="w-full h-44 rounded-xl overflow-hidden shadow-sm bg-slate-100 mb-6">
-          <img src="/path-to-step1.jpg" alt="Consultation" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+          <img src="/card1.jpg" alt="Consultation" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
         </div>
         {/* Step Context */}
         <h3 className="text-xl font-serif text-[#0E2238] font-bold mb-2">Consultation</h3>
@@ -318,7 +321,7 @@ export default function HomePage() {
           <div className="hidden xl:block absolute right-[-14px] top-1/2 -translate-y-1/2 w-2 h-2 bg-gray-300 rounded-full border border-white"></div>
         </div>
         <div className="w-full h-44 rounded-xl overflow-hidden shadow-sm bg-slate-100 mb-6">
-          <img src="/path-to-step2.jpg" alt="Strategy and Plan" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+          <img src="/card2.jpg" alt="Strategy and Plan" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
         </div>
         <h3 className="text-xl font-serif text-[#0E2238] font-bold mb-2">Strategy & Plan</h3>
         <p className="text-xs text-gray-500 leading-relaxed max-w-[240px]">
@@ -336,7 +339,7 @@ export default function HomePage() {
           <div className="hidden xl:block absolute right-[-14px] top-1/2 -translate-y-1/2 w-2 h-2 bg-gray-300 rounded-full border border-white"></div>
         </div>
         <div className="w-full h-44 rounded-xl overflow-hidden shadow-sm bg-slate-100 mb-6">
-          <img src="/path-to-step3.jpg" alt="Action and Representation" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+          <img src="/card3.jpg" alt="Action and Representation" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
         </div>
         <h3 className="text-xl font-serif text-[#0E2238] font-bold mb-2">Action & Representation</h3>
         <p className="text-xs text-gray-500 leading-relaxed max-w-[240px]">
@@ -353,7 +356,7 @@ export default function HomePage() {
           </svg>
         </div>
         <div className="w-full h-44 rounded-xl overflow-hidden shadow-sm bg-slate-100 mb-6">
-          <img src="/path-to-step4.jpg" alt="Resolution and Results" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+          <img src="/card4.jpg" alt="Resolution and Results" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
         </div>
         <h3 className="text-xl font-serif text-[#0E2238] font-bold mb-2">Resolution & Results</h3>
         <p className="text-xs text-gray-500 leading-relaxed max-w-[240px]">
@@ -661,7 +664,7 @@ export default function HomePage() {
         <div>
           {/* Image & Floating Date Box */}
           <div className="h-56 w-full relative bg-slate-900 overflow-hidden">
-            <img src={`/path-to-blog${i+1}.jpg`} alt={post.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+            <img src={`/news${i+1}.jpg`} alt={post.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
             <div className="absolute top-4 left-4 bg-white rounded-xl py-2 px-3 text-center shadow-md flex flex-col items-center min-w-[54px]">
               <span className="text-xl font-serif font-bold text-[#0E2238] leading-none">{post.day}</span>
               <span className="text-[10px] font-bold text-[#EAA33F] uppercase tracking-wider mt-1">{post.month}</span>
@@ -839,3 +842,4 @@ export default function HomePage() {
    </div>
   );
 }
+

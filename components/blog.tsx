@@ -1,4 +1,7 @@
-import Footer from "@/components/footer"
+"use client";
+import Footer from "@/components/footer";
+import Image from "next/image";
+
 export default function Blog() {
   const articles = [
     {
@@ -6,33 +9,46 @@ export default function Blog() {
       date: "May 14, 2026",
       category: "Personal Injury",
       excerpt: "Discover the critical steps you need to take immediately following an accident at work to protect your compensation claims.",
-      readTime: "4 min read"
+      readTime: "4 min read",
+      image: "/blog1.jpg"
     },
     {
       title: "Key Legal Considerations for Startup Founders in 2026",
       date: "April 28, 2026",
       category: "Corporate Law",
       excerpt: "From founder vesting schedules to intellectual property protection, avoid these common legal pitfalls when launching your business.",
-      readTime: "6 min read"
+      readTime: "6 min read",
+      image: "/blog2.jpg"
     },
     {
       title: "Navigating Child Custody Agreements: What Judges Look For",
       date: "April 10, 2026",
       category: "Family Law",
       excerpt: "An overview of the core factors family courts evaluate when determining the best interests of the child in custody disputes.",
-      readTime: "5 min read"
+      readTime: "5 min read",
+      image: "/blog3.jpg"
     },
   ];
 
   return (
     <div className="bg-gray-50 min-h-screen">
+      
       {/* Page Header Banner */}
-      <div className="bg-slate-900 text-white py-16 text-center">
-        <h1 className="text-4xl font-bold mb-4">Legal Insights & News</h1>
-        <p className="text-slate-400 max-w-2xl mx-auto px-4">
-          Stay informed with expert commentary, legal guides, and updates from our attorneys.
-        </p>
-      </div>
+      <div 
+  className="relative bg-cover bg-center bg-no-repeat text-white py-16 text-center"
+  style={{ backgroundImage: "url('/article.jpg')" }}
+>
+  {/* Dark overlay to reduce background visibility and improve text contrast */}
+  <div className="absolute inset-0 bg-slate-950/75"></div>
+
+  {/* Content wrapper needs 'relative' and 'z-10' to sit on top of the overlay */}
+  <div className="relative z-10">
+    <h1 className="text-4xl font-bold mb-4">Legal Insights & News</h1>
+    <p className="text-slate-300 max-w-2xl mx-auto px-4">
+      Stay informed with expert commentary, legal guides, and updates from our attorneys.
+    </p>
+  </div>
+</div>
 
       {/* Blog Cards Grid */}
       <div className="max-w-7xl mx-auto px-6 py-16">
@@ -43,8 +59,14 @@ export default function Blog() {
               className="bg-white border border-gray-200 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition flex flex-col justify-between"
             >
               <div>
-                <div className="bg-slate-100 h-48 w-full flex items-center justify-center text-slate-400 font-medium">
-                  Article Banner
+                {/* Image Banner Container */}
+                <div className="relative h-48 w-full bg-slate-100">
+                  <Image 
+                    src={article.image} 
+                    alt={article.title}
+                    fill
+                    className="object-cover"
+                  />
                 </div>
                 <div className="p-6">
                   <div className="flex justify-between items-center text-xs text-gray-500 mb-3">

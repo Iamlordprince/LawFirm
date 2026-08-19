@@ -1,4 +1,4 @@
-"use client";
+'use client'
 
 import { useState } from "react";
 import HomePage from "@/components/homeC";
@@ -7,6 +7,7 @@ import Pages from "@/components/pages";
 import About from "@/components/about";
 import Blog from "@/components/blog";
 import Contact from "@/components/contact";
+import Dropdown from "@/components/dropDown";
 
 export default function Home() {
 
@@ -54,6 +55,7 @@ export default function Home() {
             >
               Home
             </button>
+            <Dropdown/>
             <button 
               onClick={() => setCurrentPage("practice")}
               className={`text-base font-semibold transition-colors ${
@@ -125,9 +127,7 @@ export default function Home() {
       </main>
 
       {/* Simple Footer */}
-      <footer className="bg-slate-950 text-white py-8 text-center border-t border-slate-800">
-        <p className="text-sm text-slate-400">© 2026 Law Firm Template. All rights reserved.</p>
-      </footer>
+      
     </div>
   );
 }

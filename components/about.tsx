@@ -1,8 +1,10 @@
 import Footer from "@/components/footer";
+//import DefaultHome from '@/components/defaultHome';
 export default function AboutPage() {
   return (
     <div>
         <section className="bg-[#F9F9F9] py-16 px-6 md:px-12 lg:px-24 max-w-7xl mx-auto font-sans">
+          
   <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
     
     {/* Left Column: Image Container */}
@@ -12,7 +14,7 @@ export default function AboutPage() {
         Using standard HTML <img> for quick implementation, but you can swap with Next.js <Image /> 
       */}
       <img 
-        src="/path-to-your-image.jpg" 
+        src="/about-us.jpg" 
         alt="Law library with scale and gavel" 
         className="w-full h-full object-cover absolute inset-0"
       />
